@@ -1,0 +1,3 @@
+aiogram>=3.13,<4
+# Only needed when the bot runs behind a SOCKS/HTTP proxy:
+# aiohttp-socks>=0.9
