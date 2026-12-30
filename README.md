@@ -99,6 +99,9 @@ ADMIN_COMMAND=admin_5432_x9
 ```text
 UpiMan/
 ├── main.py                  # نقطه شروع
+├── requirements.txt         # پکیج‌های پایتون
+├── .env.example             # نمونه تنظیمات (کپی کن به .env)
+├── LICENSE                  # لایسنس MIT
 ├── app/
 │   ├── config.py            # تنظیمات و خوندن .env
 │   ├── bot.py               # ساخت ربات و وصل کردن بخش‌ها
